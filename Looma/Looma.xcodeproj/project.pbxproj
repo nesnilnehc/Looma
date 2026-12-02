@@ -10,6 +10,25 @@
 		F198D1362EB1E93C008FA427 /* Looma.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Looma.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		F198D1442EB1F000008FA427 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F198D1452EB1F000008FA427 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F198D1442EB1F000008FA427 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F198D1382EB1E93C008FA427 /* Looma */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -95,6 +114,8 @@
 			mainGroup = F198D12D2EB1E93C008FA427;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
+			packageReferences = (
+			);
 			productRefGroup = F198D1372EB1E93C008FA427 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";

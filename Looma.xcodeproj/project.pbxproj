@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		F198D1362EB1E93C008FA427 /* Looma.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Looma.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F198D14F2EB1FBFD008FA427 /* Looma.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Looma.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -41,6 +42,13 @@
 			isa = PBXGroup;
 			children = (
 				F198D1362EB1E93C008FA427 /* Looma.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F198D1512EB1FBFD008FA427 /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -97,6 +105,12 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F198D1372EB1E93C008FA427 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = F198D1512EB1FBFD008FA427 /* Products */;
+					ProjectRef = F198D14F2EB1FBFD008FA427 /* Looma.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				F198D1352EB1E93C008FA427 /* Looma */,
