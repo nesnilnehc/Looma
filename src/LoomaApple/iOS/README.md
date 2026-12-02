@@ -7,40 +7,47 @@ A beautiful, mindful reflection and meditation app built with SwiftUI and SwiftD
 The Xcode project builds the iOS app. The watchOS and widget sources require their own targets.
 
 ### Mindful Breathing
+
 - **Multiple Breathing Patterns**: Default, Box Breathing, 4-7-8 Technique, Deep Relaxation, and Energizing
 - **Guided Animation**: Beautiful visual breathing guide with customizable patterns
 - **Pattern Selection**: Choose the breathing technique that suits your needs
 
 ### Reflection Journaling
+
 - **Mood Tracking**: 12 different mood types with emoji indicators
 - **Intensity Scale**: Rate your emotional intensity (1-10)
 - **Rich Text Input**: Write detailed reflections with auto-save
 - **Custom Tags**: Organize your thoughts with tags
 
 ### Insights & Analytics
+
 - **Mood Distribution**: Visualize your emotional patterns with charts
 - **Intensity Trends**: Track your emotional intensity over time
 - **Streak Tracking**: Build a daily reflection habit
 - **Statistics Dashboard**: Comprehensive view of your journey
 
 ### Data Sync & Export
+
 - **iCloud Sync**: Seamless synchronization across all your devices
 - **Data Export**: Export your reflections in JSON, TXT, or CSV format
 - **Privacy First**: All data stored locally with optional cloud sync
 
 ### Multi-platform Support
+
 - **iOS & iPadOS**: Full-featured mobile experience
 - **macOS**: Desktop app with split-view history sidebar
 - **watchOS**: Quick check-ins and breathing exercises on your wrist (code ready)
 - **Widgets**: Home screen widgets for quick access (code ready)
 
 ### Internationalization
+
 - **English** (en)
 - **简体中文** (Simplified Chinese)
 - **繁體中文** (Traditional Chinese)
 - **日本語** (Japanese)
 
 ### Smart Notifications
+
 - **Daily Reminders**: Schedule custom reflection reminders
 - **Streak Alerts**: Get notified to maintain your streak
 - **Customizable Timing**: Set reminders that fit your schedule
@@ -63,26 +70,22 @@ The Xcode project builds the iOS app. The watchOS and widget sources require the
 
 ### Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/nesnilnehc/Looma.git
-cd Looma
-```
+1. Clone the repository.
 
-2. Open the project:
-```bash
-open src/LoomaApple/iOS/Looma.xcodeproj
-```
+   ```bash
+   git clone https://github.com/nesnilnehc/Looma.git
+   cd Looma
+   ```
 
-3. Install SwiftLint (optional but recommended):
-```bash
-brew install swiftlint
-```
-See [SWIFTLINT_SETUP.md](SWIFTLINT_SETUP.md) for detailed setup instructions.
+2. Open the project.
 
-4. Build and run:
-- Select your target device or simulator
-- Press `Cmd + R` to build and run
+   ```bash
+   open src/LoomaApple/iOS/Looma.xcodeproj
+   ```
+
+3. Select an iOS simulator and press `Cmd + R`.
+
+SwiftLint is optional. See the [SwiftLint setup guide](SWIFTLINT_SETUP.md) for installation.
 
 ## Project Structure
 
@@ -118,24 +121,28 @@ Looma/
 ### Completed Features
 
 #### Short-term (Weeks 1-2)
+
 1. **Mood Tracking System** - Complete emotion classification with 12 mood types
 2. **Mood Picker UI** - Beautiful grid layout with intensity slider
 3. **Dark Mode** - Full system-level dark mode support
 4. **Data Export** - JSON, TXT, and CSV export with ExportManager
 
 #### Mid-term (Months 1-2)
-5. **iCloud Sync** - SwiftData CloudKit integration
-6. **Breathing Patterns** - 5 different guided meditation modes
-7. **Local Notifications** - Daily reminders and streak notifications
-8. **Statistics Dashboard** - Charts, trends, and insights
+
+1. **iCloud Sync** - SwiftData CloudKit integration
+2. **Breathing Patterns** - 5 different guided meditation modes
+3. **Local Notifications** - Daily reminders and streak notifications
+4. **Statistics Dashboard** - Charts, trends, and insights
 
 #### Long-term (Months 3-6)
-9. **Apple Watch** - Ready-to-use Watch app code
-10. **Widgets** - Home screen widget implementation
-11. **Internationalization** - 4 languages support (EN, ZH-CN, ZH-TW, JA)
+
+1. **Apple Watch** - Ready-to-use Watch app code
+2. **Widgets** - Home screen widget implementation
+3. **Internationalization** - 4 languages support (EN, ZH-CN, ZH-TW, JA)
 
 #### Code Quality
-12. **SwiftLint** - Complete configuration and setup guide
+
+1. **SwiftLint** - Complete configuration and setup guide
 
 ### Setup Required
 
@@ -171,7 +178,3 @@ This project is licensed under the MIT License.
 - Icons and SF Symbols by Apple
 - Inspiration from mindfulness and meditation practices
 - SwiftUI and SwiftData frameworks by Apple
-
----
-
-**Made with SwiftUI**
